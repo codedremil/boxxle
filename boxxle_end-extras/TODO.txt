@@ -1,0 +1,5 @@
+1) Sur le dernier puzzle, le changeNext provoque une erreur (il ne faut pas passer au-delà)
+2) afficher le niveau du jeu et le numéro du dernier niveau
+3) ne pas animer le joueur quand il ne bouge pas
+4) réduire la taille du  jeu ou implémenter un "zoom"
+5) faire autrement pour la fin du jeu
